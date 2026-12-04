@@ -2,11 +2,11 @@
 const ROW_COUNT = 10;
 const DEFAULT_YEAR = 2025;
 const RECIPIENTS = [
-  "vittorio.piaser@enextechnologies.com",
+  "stefano.tartaglia@enextechnologies.com",
   "marco.lazzarin@enextechnologies.com",
   "giacomo.reato@enextechnologies.com",
   "nicolo.mattiuzzo@enextechnologies.com",
-  "enrico.saccon@enextechnologies.com",
+  "sara.girardi@enextechnologies.com",
   "alessio.burakowski@enextechnologies.com"
 ];
 
